@@ -155,3 +155,6 @@ Selama mengerjakan tugas pembuatan website Pixelora Photo Studio, saya mendapatk
 
 - Vellycia Jeslyn :
 Selama mengerjakan proyek website ini, saya jadi lebih paham cara membuat website menggunakan HTML dan CSS. Awalnya saya sempat bingung dan beberapa kali mengalami error, terutama saat mengatur tampilan halaman. Tapi dari situ saya belajar bagaimana cara memperbaiki kesalahan dan membuat tampilan website menjadi lebih bagus. Saya juga belajar bekerja sama dengan teman kelompok dan menggunakan GitHub. Menurut saya, proyek ini cukup seru karena saya bisa mencoba hal-hal baru dan mendapatkan pengalaman yang sebelumnya belum saya punya.
+
+Vincent Daslim :
+selama pengerjaan saya mempelajari cara membuat website sederhana menggunakan bahasa pemrogaman HTML dan CSS.Pada awal pembuatan saya sempat bingung bagaimana membuat kode dari hasil ide yang muncul dikepala saya dan juga kadang ada masalah berupa error pada VS code maupun terminal untuk Git, kerja sama tim juga diperlukan untuk proyek ini agar tidak ada salah pemahaman bagi orang yang melanjutkan tugas yang diberikan.Pembelajaran yuang saya dapat adalah cara untuk membuat website umum menggunkan HTML dan CSS dan juga kordinasi yang baik antar rekan akan membawa pekerjaaan menjadi lebih mudah dan tepat.
