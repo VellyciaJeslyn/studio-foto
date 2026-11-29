@@ -37,9 +37,16 @@ Kami memilih foto dari google dan pinterest kemudian meminta ai untuk mengubah w
 3 kendala dan 
 1. Awalnya ada terjadi error pada logo yang ditempatkan di halaman index, tidak muncul pada website dan tidak mengarah pada logo yang ada di images. Setelah di eksplorasi ternyata ada kesalahan dalam penggunaan tanda simbol dan peletakannya.
 
+2. Saat menambahkan navbar dan logo ke halaman khusus, posisi navbar sempat berubah dan tidak sesuai dengan halaman lainnya. Logo juga terlihat terlalu kecil dan beberapa menu tidak tersusun dengan rapi. Setelah diperiksa, ternyata terdapat perbedaan penggunaan class antara HTML dan CSS.
+
+3. Selama mengatur tampilan website, beberapa kode CSS ternyata saling memengaruhi sehingga perubahan pada satu bagian bisa membuat bagian lainnya ikut berubah. Hal ini membuat kami harus memeriksa kembali kode CSS dan menyesuaikan pengaturannya agar tampilan setiap halaman tetap konsisten.
+
 <!-- Refleksi setiap anggota -->
 Fania Ozora:
 Selama proses pengerjaan tugas membuat website usaha Photoshop ini saya pelajari bahwa berkolaborasi dan bekerja sama bisa dilakukan dengan GitHub walaupun bagian yang sulit adalah ketika push yang dilakukan ternyata gagal atau mengalami kesalahan serta mengalami situasi yang bikin bingung seperti link antar halaman rusak setelah nama file diganti, tetapi hal ini diatasi dengan melihat kesalahan mulai dari bagian mana dan memperbaiki nya dengan bantuan teman dan dari bertanya ke internet (Google). Saya belajar bahwa nama file, link, dan class harus selalu konsisten supaya halaman-halaman bisa tampil dengan benar. Saya juga belajar membuat styling kartu paket dengan CSS Grid lagi untuk menyusun elemen dan baris, serta bekerja lewat branch dan pull request supaya pekerjaan kelompok tidak saling menimpa.
 
 Felix Johnson:
 Selama mengerjakan tugas pembuatan website Pixelora Photo Studio, saya mendapatkan pengalaman dan pengetahuan baru dalam menggunakan HTML dan CSS. Saya belajar membuat halaman website, mengatur tampilan, menyusun paket harga fotografi, serta menghubungkan file HTML dengan CSS. Meskipun terdapat beberapa kesulitan, saya berusaha menyelesaikannya secara bertahap. Dari tugas ini, saya menjadi lebih memahami dasar-dasar pembuatan website dan pentingnya kerja sama serta ketelitian dalam menyelesaikan proyek.
+
+Vellycia Jeslyn :
+Selama mengerjakan proyek website ini, saya jadi lebih paham cara membuat website menggunakan HTML dan CSS. Awalnya saya sempat bingung dan beberapa kali mengalami error, terutama saat mengatur tampilan halaman. Tapi dari situ saya belajar bagaimana cara memperbaiki kesalahan dan membuat tampilan website menjadi lebih bagus. Saya juga belajar bekerja sama dengan teman kelompok dan menggunakan GitHub. Menurut saya, proyek ini cukup seru karena saya bisa mencoba hal-hal baru dan mendapatkan pengalaman yang sebelumnya belum saya punya.
