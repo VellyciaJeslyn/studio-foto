@@ -137,7 +137,7 @@ Foto-foto berikut dicari dari Google dan Pinterest, lalu warnanya diubah dengan 
 Logo Pixelora dengan latar transparan dibuat oleh anggota kelompok (Fania) menggunakan Adobe Photoshop 2020.
 
 <!-- Catatan Proses -->
-**kendala**
+# Kendala dan Solusi
 1. Awalnya ada terjadi error pada logo yang ditempatkan di halaman index, tidak muncul pada website dan tidak mengarah pada logo yang ada di images. Setelah dieksplorasi ternyata ada kesalahan dalam penggunaan tanda simbol dan peletakannya.
 
 2. Saat menambahkan navbar dan logo ke halaman khusus, posisi navbar sempat berubah dan tidak sesuai dengan halaman lainnya. Logo juga terlihat terlalu kecil dan beberapa menu tidak tersusun dengan rapi. Setelah diperiksa, ternyata terdapat perbedaan penggunaan class antara HTML dan CSS.
@@ -145,7 +145,7 @@ Logo Pixelora dengan latar transparan dibuat oleh anggota kelompok (Fania) mengg
 3. Selama mengatur tampilan website, beberapa kode CSS ternyata saling memengaruhi sehingga perubahan pada satu bagian bisa membuat bagian lainnya ikut berubah. Hal ini membuat kami harus memeriksa kembali kode CSS dan menyesuaikan pengaturannya agar tampilan setiap halaman tetap konsisten.
 
 <!-- Refleksi setiap anggota -->
-**Refleksi Setiap Anggota**
+# Refleksi Setiap Anggota
 
 - Fania Ozora:
 Selama proses pengerjaan tugas membuat website usaha studio foto ini saya pelajari bahwa berkolaborasi dan bekerja sama bisa dilakukan dengan GitHub walaupun bagian yang sulit adalah ketika push yang dilakukan ternyata gagal atau mengalami kesalahan serta mengalami situasi yang bikin bingung seperti link antar halaman rusak setelah nama file diganti, tetapi hal ini diatasi dengan melihat kesalahan mulai dari bagian mana dan memperbaiki nya dengan bantuan teman dan dari bertanya ke internet (Google). Saya belajar bahwa nama file, link, dan class harus selalu konsisten supaya halaman-halaman bisa tampil dengan benar. Saya juga belajar membuat styling kartu paket dengan CSS Grid lagi untuk menyusun elemen dan baris, serta bekerja lewat branch dan pull request supaya pekerjaan kelompok tidak saling menimpa.
@@ -158,3 +158,8 @@ Selama mengerjakan proyek website ini, saya jadi lebih paham cara membuat websit
 
 - Vincent Daslim :
 selama pengerjaan saya mempelajari cara membuat website sederhana menggunakan bahasa pemrogaman HTML dan CSS.Pada awal pembuatan saya sempat bingung bagaimana membuat kode dari hasil ide yang muncul dikepala saya dan juga kadang ada masalah berupa error pada VS code maupun terminal untuk Git, kerja sama tim juga diperlukan untuk proyek ini agar tidak ada salah pemahaman bagi orang yang melanjutkan tugas yang diberikan.Pembelajaran yuang saya dapat adalah cara untuk membuat website umum menggunkan HTML dan CSS dan juga kordinasi yang baik antar rekan akan membawa pekerjaaan menjadi lebih mudah dan tepat.
+
+<!-- Catatan Penggunaan AI -->
+# Catatan Penggunaan AI
+1. Kami mengggunakan AI untuk merubah warna gambar agar sesuai dengan tema.
+2. Saat terjadi error kami bertanya kepada AI apa yang menjadi kendala.
