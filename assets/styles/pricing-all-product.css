@@ -1,6 +1,12 @@
 
+.detail-header {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
 
-.detail-header,
 .detail-section {
     max-width: 1100px;
     margin: 0 auto;
@@ -46,3 +52,4 @@
     padding: 8px 0;
     border-top: 1px solid white;
 }
+
